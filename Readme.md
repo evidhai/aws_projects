@@ -158,7 +158,7 @@ flowchart TB
     Networking --> VPC
     Networking --> Route53[Route 53]
     Networking --> CloudFront
-    Networking --> LambdaEdge[Lambda@Edge]
+    Networking --> LambdaEdge["Lambda@Edge"]
     Networking --> CloudFrontFn[CloudFront Functions]
     Networking --> GlobalAccelerator[Global Accelerator]
     Networking --> APIGateway[API Gateway]
